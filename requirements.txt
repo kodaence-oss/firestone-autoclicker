@@ -1,0 +1,10 @@
+# Direct dependencies only; sub-dependencies (PyScreeze, PyGetWindow, ...) are
+# pulled in by PyAutoGUI. Works with current Python (3.10 - 3.13) and with
+# numpy 2.x / opencv 4.x-5.x.
+pyautogui>=0.9.54
+pyscreeze>=1.0.1
+opencv-python>=4.9
+numpy>=1.26
+pillow>=10.2
+# optional (stats): pytesseract>=0.3.10
+# optional (stats): openpyxl>=3.1
